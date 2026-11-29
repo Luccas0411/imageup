@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+out/
+web/dist/
+web/server/uploads/
+web/server/outputs/
+resources/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

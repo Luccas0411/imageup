@@ -1,0 +1,12 @@
+{
+  "name": "imageup",
+  "private": true,
+  "version": "1.0.0",
+  "productName": "ImageUp",
+  "description": "ImageUp - Aprimoramento de imagens com IA",
+  "license": "MIT",
+  "scripts": {
+    "site": "npm --prefix web run dev",
+    "build": "npm --prefix web run build"
+  }
+}
